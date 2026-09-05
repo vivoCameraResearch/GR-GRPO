@@ -1,0 +1,8 @@
+*outputs*
+*__pycache__*
+*visualize*
+*swanlog*
+*.vscode*
+*geneval_train_metadata_7B_split*
+*draw_train_metadata_1B_split*
+*seed3407_*
